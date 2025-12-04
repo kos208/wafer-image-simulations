@@ -11,8 +11,6 @@ A focused, physics-based simulator for generating realistic wafer alignment mark
 - 2-3 deformation modes: Translation (dx, dy), rotation (theta), small affine warp (strain, shear)
 - Grayscale images
 
-**Product definition:**
-> "A conditional generator of realistic wafer alignment mark images, given optical + deformation parameters."
 
 ## Architecture
 
@@ -153,7 +151,7 @@ python generate_dataset.py
 python evaluate_alignment.py
 ```
 
-## Dataset Generation (Section 3.1)
+## Dataset Generation 
 
 The simulator can generate large synthetic datasets:
 
@@ -181,7 +179,7 @@ dataset = generator.generate_dataset(
 - Ground truth: `(n_samples, 6)` - Deformation parameters (dx, dy, theta, strain_x, strain_y, shear)
 - Metadata: JSON file with dataset information
 
-## Evaluation Metrics (Section 6)
+## Evaluation Metrics
 
 The simulator includes evaluation tools to test alignment algorithms:
 
@@ -276,11 +274,8 @@ The simulator generates:
 
 This is the physics-based baseline (Section 2). Future enhancements:
 
-1. **Domain Adaptation** (Section 3.2): Fine-tune on real images when available
-2. **Diffusion Model** (Section 4): Add residual diffusion model on top of physics baseline
-3. **Training Pipeline** (Section 5): Integrate with ML training workflows
-4. **Product Integration** (Section 7): API, Python SDK, training pipeline integration
+1. **Domain Adaptation**: Fine-tune on real images when available
+2. **Diffusion Model**: Add residual diffusion model on top of physics baseline
+3. **Training Pipeline**: Integrate with ML training workflows
+4. **Product Integration**: API, Python SDK, training pipeline integration
 
-## License
-
-Internal ASML tool - Not for external distribution.
